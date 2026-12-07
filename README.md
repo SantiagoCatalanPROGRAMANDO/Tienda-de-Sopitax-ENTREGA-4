@@ -1,41 +1,37 @@
-# TIENDA DE TCG DE SOPITAX
+# TIENDA DE TCG DE SOPITAX – ENTREGA 4
 
-## Descripción del proyecto
+## Maquetación Avanzada de Grilla y Responsividad
 
-Este proyecto consiste en el desarrollo de un sitio web para una tienda de Trading Card Games (TCG), llamada **Tienda de TCG de Sopitax**.
+### Descripción del proyecto
 
-El sitio presenta información sobre la tienda, su historia, los productos disponibles, las categorías y los medios de contacto. También incluye una sección de preguntas frecuentes para facilitar la navegación de los usuarios.
+Este proyecto consiste en el desarrollo de un sitio web para la **Tienda de TCG de Sopitax**, dedicado a productos y accesorios relacionados con Yu-Gi-Oh!, orientado a jugadores y coleccionistas.
 
-## Objetivo de la Entrega 3
+En esta cuarta entrega se incorporaron herramientas de maquetación avanzada mediante CSS Grid y se implementó una estrategia de diseño responsive Mobile-First.
 
-En esta entrega se trabaja sobre la distribución y organización de los elementos del sitio web mediante **Flexbox y propiedades de espaciado en CSS**.
+### Objetivos de la entrega
 
-Se busca mejorar la presentación visual, la alineación de los componentes y la adaptación del diseño a diferentes tamaños de pantalla.
+- Implementar CSS Grid para organizar secciones y contenidos.
+- Utilizar `grid-template-areas` para definir áreas semánticas.
+- Aplicar unidades flexibles como `fr`.
+- Implementar una estructura Mobile-First.
+- Incorporar un breakpoint de escritorio mediante `min-width: 1024px`.
+- Mantener Flexbox para la distribución de elementos y navegación.
+- Utilizar `gap`, `padding` y `margin` para controlar los espacios.
 
-## Tecnologías utilizadas
+### Tecnologías utilizadas
 
-- HTML5: estructura y contenido de las páginas.
-- CSS3: estilos, diseño y organización de los elementos.
-- Flexbox: distribución y alineación de los componentes.
-- Bootstrap 5: recursos de diseño y estilos complementarios.
-- Google Fonts: tipografía Abel.
-- GitHub: alojamiento y control de versiones del proyecto.
+- HTML5.
+- CSS3.
+- CSS Grid.
+- Flexbox.
+- Media Queries.
+- Google Fonts (Abel).
+- Bootstrap 5.3.8.
 
-## Estructura del proyecto
+### Estructura del proyecto
 
 ```text
-Tienda-de-Sopitax-ENTREGA-3/
-│
-├── index.html
-│
-├── pages/
-│   ├── contacto.html
-│   ├── faq.html
-│   ├── historia.html
-│   └── productos.html
-│
-├── styles/
-│   └── styles.css
+Tienda-de-Sopitax-ENTREGA-4/
 │
 ├── assets/
 │   ├── faq.jpg
@@ -44,10 +40,11 @@ Tienda-de-Sopitax-ENTREGA-3/
 │   ├── productos.jpg
 │   └── telefijo.jpg
 │
-└── README.md
-```
-
-## Trabajos realizados en esta entrega
-
-- Incorporación de un reset universal mediante el selector `*`.
-- Implementación de Flexbox en la barra de navegación.
+├── pages/
+│   ├── contacto.html
+│   ├── faq.html
+│   ├── historia.html
+│   └── productos.html
+│
+├── styles/
+│   └── styles
