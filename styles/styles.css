@@ -1,4 +1,3 @@
-
 /* =========================
    RESET Y ESTILOS GENERALES
    ========================= */
@@ -48,18 +47,21 @@ h3 {
 header {
     background-color: #171A2E;
     color: #F4F4F8;
-    padding: 24px 30px;
+    padding: 20px 16px;
 
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
     align-items: center;
     gap: 20px;
 }
 
 .marca {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
     gap: 15px;
+    text-align: center;
 }
 
 .marca img {
@@ -71,7 +73,7 @@ header {
 
 header h1 {
     color: #E0B44C;
-    font-size: 2rem;
+    font-size: 1.8rem;
 }
 
 nav ul {
@@ -79,7 +81,7 @@ nav ul {
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 8px;
     list-style: none;
 }
 
@@ -87,8 +89,8 @@ nav a {
     display: inline-block;
     color: #F4F4F8;
     text-decoration: none;
-    font-size: 1.1rem;
-    padding: 10px 12px;
+    font-size: 1rem;
+    padding: 8px 10px;
     border-radius: 5px;
 }
 
@@ -105,13 +107,13 @@ nav a:focus {
 main {
     width: min(1100px, 92%);
     margin: 0 auto;
-    padding: 32px 0;
+    padding: 24px 0;
 }
 
 section,
 article {
-    margin-bottom: 28px;
-    padding: 24px;
+    margin-bottom: 24px;
+    padding: 20px;
     background-color: #FFFFFF;
     border-radius: 10px;
 }
@@ -119,7 +121,6 @@ article {
 section {
     display: flex;
     flex-direction: column;
-    align-items: stretch;
     gap: 16px;
 }
 
@@ -137,7 +138,7 @@ p {
    ========================= */
 
 figure {
-    margin: 20px 0;
+    margin: 16px 0;
     text-align: center;
 }
 
@@ -153,38 +154,82 @@ figcaption {
 }
 
 /* =========================
-   BANNER DE INICIO
+   GRID DE INICIO
    ========================= */
 
-.bannerIndex {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    justify-content: center;
+.inicio-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "bienvenida"
+        "imagen";
+    gap: 20px;
     align-items: center;
-    margin-bottom: 28px;
 }
 
-.bannerIndex img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
+.inicio-texto {
+    grid-area: bienvenida;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.inicio-imagen {
+    grid-area: imagen;
 }
 
 /* =========================
-   CATEGORÍAS Y PRODUCTOS
+   GRID DE PRODUCTOS
+   ========================= */
+
+.productos-intro {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "presentacion"
+        "foto";
+    gap: 20px;
+    align-items: center;
+}
+
+.productos-texto {
+    grid-area: presentacion;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.productos-imagen {
+    grid-area: foto;
+}
+
+/* =========================
+   GRID DE CATEGORÍAS
    ========================= */
 
 .categorias {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: stretch;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "cartas"
+        "accesorios"
+        "coleccion";
     gap: 20px;
 }
 
+.categoria-cartas {
+    grid-area: cartas;
+}
+
+.categoria-accesorios {
+    grid-area: accesorios;
+}
+
+.categoria-coleccion {
+    grid-area: coleccion;
+}
+
 .categorias article {
-    flex: 1 1 220px;
     margin-bottom: 0;
     padding: 24px;
     display: flex;
@@ -207,60 +252,71 @@ footer a {
     color: #E0B44C;
 }
 
+footer nav {
+    margin-top: 12px;
+}
+
 /* =========================
-   DISEÑO RESPONSIVE
+   RESPONSIVE DESKTOP
+   MOBILE FIRST
    ========================= */
 
-@media (max-width: 850px) {
+@media (min-width: 1024px) {
+
     header {
-        flex-direction: column;
-        justify-content: center;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 30px;
     }
 
     .marca {
-        flex-wrap: wrap;
-        justify-content: center;
-        text-align: center;
-    }
-
-    header nav ul {
-        justify-content: center;
-    }
-}
-
-@media (max-width: 600px) {
-    header {
-        padding: 20px 12px;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        text-align: left;
     }
 
     header h1 {
-        font-size: 1.7rem;
-    }
-
-    h2 {
-        font-size: 1.6rem;
+        font-size: 2rem;
     }
 
     nav ul {
-        gap: 8px;
+        gap: 12px;
     }
 
     nav a {
-        font-size: 1rem;
-        padding: 8px;
+        font-size: 1.1rem;
+        padding: 10px 12px;
     }
 
     main {
-        width: 94%;
-        padding: 20px 0;
+        padding: 32px 0;
     }
 
-    section,
-    article {
-        padding: 20px;
+    /* Inicio: dos columnas */
+
+    .inicio-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "bienvenida imagen";
+        gap: 32px;
     }
+
+    /* Productos: dos columnas */
+
+    .productos-intro {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "presentacion foto";
+        gap: 32px;
+    }
+
+    /* Categorías: tres columnas */
 
     .categorias {
-        flex-direction: column;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            "cartas accesorios coleccion";
+        gap: 24px;
     }
 }
