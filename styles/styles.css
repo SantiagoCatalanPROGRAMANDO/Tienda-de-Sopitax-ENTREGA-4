@@ -1,0 +1,266 @@
+
+/* =========================
+   RESET Y ESTILOS GENERALES
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Abel", Arial, sans-serif;
+    background-color: #F4F4F8;
+    color: #22253B;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: #6C63FF;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-size: 1.3rem;
+}
+
+/* =========================
+   ENCABEZADO Y NAVEGACIÓN
+   ========================= */
+
+header {
+    background-color: #171A2E;
+    color: #F4F4F8;
+    padding: 24px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.marca img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+header h1 {
+    color: #E0B44C;
+    font-size: 2rem;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+}
+
+nav a {
+    display: inline-block;
+    color: #F4F4F8;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 10px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #6C63FF;
+    color: #FFFFFF;
+}
+
+/* =========================
+   CONTENIDO PRINCIPAL
+   ========================= */
+
+main {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    padding: 32px 0;
+}
+
+section,
+article {
+    margin-bottom: 28px;
+    padding: 24px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+}
+
+section h2,
+article h2 {
+    color: #171A2E;
+}
+
+p {
+    margin: 0;
+}
+
+/* =========================
+   IMÁGENES Y FIGURAS
+   ========================= */
+
+figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+figure img {
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+figcaption {
+    margin-top: 8px;
+    font-size: 0.95rem;
+}
+
+/* =========================
+   BANNER DE INICIO
+   ========================= */
+
+.bannerIndex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.bannerIndex img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* =========================
+   CATEGORÍAS Y PRODUCTOS
+   ========================= */
+
+.categorias {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+}
+
+.categorias article {
+    flex: 1 1 220px;
+    margin-bottom: 0;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* =========================
+   PIE DE PÁGINA
+   ========================= */
+
+footer {
+    background-color: #171A2E;
+    color: #F4F4F8;
+    text-align: center;
+    padding: 22px 16px;
+}
+
+footer a {
+    color: #E0B44C;
+}
+
+/* =========================
+   DISEÑO RESPONSIVE
+   ========================= */
+
+@media (max-width: 850px) {
+    header {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .marca {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    header nav ul {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 1rem;
+        padding: 8px;
+    }
+
+    main {
+        width: 94%;
+        padding: 20px 0;
+    }
+
+    section,
+    article {
+        padding: 20px;
+    }
+
+    .categorias {
+        flex-direction: column;
+    }
+}
